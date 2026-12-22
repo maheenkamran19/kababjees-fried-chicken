@@ -1,0 +1,2399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kababjees Fried Chicken</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="shortcut icon" href="images/logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap" rel="stylesheet">
+</head>
+
+<body class="m-0 p-0">
+    <input type="checkbox" id="drawerToggle" class="drawer-toggle">
+    <div class="decor mt-0 pt-0">
+        <img src="images/decor.webp" alt="decor" class="w-100 d-block">
+    </div>
+
+    <header class="nav-bar px-2 px-lg-4 py-2 py-lg-4">
+        <div class="main mx-auto mt-lg-3">
+            <!-- Main Single-Line Header Bar -->
+            <div class="location d-flex flex-nowrap align-items-center justify-content-between gap-2 gap-lg-3 border border-1 border-secondary-subtle rounded-5 rounded-lg-pill px-2 px-lg-3 py-2 py-lg-1">
+                <!-- Change Location (Mobile + Tablet + Laptop) -->
+                <button type="button"
+                    class="pin-location border border-1 rounded-3 rounded-lg-4 border-secondary-subtle my-lg-2 ms-lg-2 px-2 py-1 d-inline-flex align-items-center gap-1 text-start flex-shrink-0">
+                    <img src="images/location.webp" alt="pin location" class="custom-width flex-shrink-0">
+                    <div class="text lh-sm me-1 me-lg-2 text-nowrap">
+                        <div class="loc-title fw-bold text-dark">Change Location</div>
+                        <div class="loc-sub fw-medium">3 Talwar</div>
+                    </div>
+                    <span class="arrow text-danger"><i class="fa-solid fa-angle-down"></i></span>
+                </button>
+                <div class="divider d-none d-lg-block flex-shrink-0"></div>
+                <!-- Contact Text + Icon (Laptop lg+) -->
+                <div class="d-none d-lg-inline-flex align-items-center gap-2 flex-shrink-0">
+                    <img src="images/contact.webp" alt="contact" class="custom-width2 flex-shrink-0">
+                    <div class="text lh-1 me-2 text-nowrap">
+                        <div class="title fw-bold text-dark">Contact us</div>
+                        <a href="#" class="loc-sub fw-medium text-decoration-none">021-111-666-111</a>
+                    </div>
+                </div>
+                <!-- Logo (Center, single line) -->
+                <img src="images/kababjee-logo.webp" alt="logo" class="logo flex-shrink-0 mx-auto mx-lg-3">
+                <!-- Submit Your Complaint (Laptop lg+ inside bar) -->
+                <a href="complaint.html" target="_blank"
+                    class="text-decoration-none d-none d-lg-inline-flex flex-shrink-0">
+                    <button type="button"
+                        class="btn border border-1 rounded-3 border-danger-subtle bg-white my-2 px-2 py-2 d-inline-flex align-items-center justify-content-between gap-2 text-start complaint-btn-nav">
+                        <div class="text lh-sm text-nowrap">
+                            <div class="loc-title-2 fw-bold text-dark">Submit Your Complaint</div>
+                            <div class="loc-sub-2 fw-light">From Complaint to Care - Share With Us</div>
+                        </div>
+                        <img src="images/submit-btn.webp" alt="submit icon" class="custom-width flex-shrink-0">
+                    </button>
+                </a>
+
+                <div class="divider d-none d-lg-block flex-shrink-0"></div>
+
+                <!-- Right Controls: Contact Icon (Mobile/Tablet) + Bucket + Menu -->
+                <div class="d-inline-flex align-items-center gap-1 gap-sm-2 gap-lg-3 flex-shrink-0">
+                    <a href="tel:021111666111"
+                        class="d-inline-flex d-lg-none align-items-center justify-content-center flex-shrink-0"
+                        aria-label="Contact us">
+                        <img src="images/contact.webp" alt="contact" class="mobile-contact-icon">
+                    </a>
+
+                    <button type="button" class="position-relative border-0 bg-transparent p-0 flex-shrink-0">
+                        <img src="images/bucket.webp" alt="add to cart" class="bucket">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            0
+                        </span>
+                    </button>
+
+                    <div class="divider flex-shrink-0"></div>
+
+                    <label for="drawerToggle" class="drawer-open-label m-0 me-lg-2 flex-shrink-0"
+                        aria-label="Open Menu">
+                        <img src="images/button.webp" alt="button" class="d-block menu-icon">
+                    </label>
+                </div>
+
+            </div>
+
+            <!-- Mobile & Tablet Only: Green Banner + Complaint Strip (Below 992px) -->
+            <div class="d-flex d-lg-none flex-column align-items-center gap-2 mt-2">
+                <div class="w-100">
+                    <img src="images/first-banner.webp" alt="Kababjees fried chicken"
+                        class="w-100 d-block rounded-4 mobile-green-banner">
+
+                </div>
+
+                <a href="complaint.html" target="_blank" class="text-decoration-none w-100 mobile-complaint-wrap">
+                    <button type="button"
+                        class="btn w-100 border border-1 rounded-3 border-danger-subtle bg-white px-3 py-2 d-flex align-items-center justify-content-between gap-2 text-start">
+                        <div class="text lh-sm text-nowrap overflow-hidden">
+                            <div class="loc-title-2 fw-bold text-dark">Submit Your Complaint</div>
+                            <div class="loc-sub-2 fw-light">From Complaint to Care - Share With Us</div>
+                        </div>
+                        <img src="images/submit-btn.webp" alt="submit icon" class="custom-width flex-shrink-0">
+                    </button>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- dark backdrop -->
+    <label for="drawerToggle" class="drawer-backdrop" aria-label="Close Menu"></label>
+    <!-- Right slide Over Drawer -->
+    <aside class="drawer-panel d-flex flex-column justify-content-between shadow-lg">
+        <div class="p-1 p-sm-2">
+            <div class="d-flex align-items-center justify-content-between mb-4 pt-1">
+                <h5 class="fw-bold text-dark mb-0 ms-1 fs-6">Kababjees Fried Chicken</h5>
+                <label for="drawerToggle"
+                    class="drawer-close-btn rounded-circle d-flex align-items-center justify-content-center"
+                    aria-label="Close Menu">
+                    <i class="fa-solid fa-xmark text-dark"></i>
+                </label>
+            </div>
+            <div class="d-flex flex-column gap-2">
+                <a href="feedback.html" target="_blank" rel="noopener noreferrer"
+                    class="drawer-item d-flex align-items-center justify-content-between px-3 py-2 text-decoration-none">
+                    <span class="d-flex align-items-center gap-3 fw-semibold">
+                        <i class="fa-regular fa-message fs-5 text-dark"></i>
+                        <span>Submit Your Complaint</span>
+                    </span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-secondary small"></i>
+                </a>
+                <a href="#locations" target="_blank" rel="noopener noreferrer"
+                    class="drawer-item d-flex align-items-center justify-content-between px-3 py-2 text-decoration-none">
+                    <span class="d-flex align-items-center gap-3 fw-semibold">
+                        <i class="fa-solid fa-location-dot fs-5 text-dark"></i>
+                        <span>Our Locations</span>
+                    </span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-secondary small"></i>
+                </a>
+                <a href="#blogs" target="_blank" rel="noopener noreferrer"
+                    class="drawer-item d-flex align-items-center justify-content-between px-3 py-2 text-decoration-none">
+                    <span class="d-flex align-items-center gap-3 fw-semibold">
+                        <i class="fa-regular fa-file-lines fs-5 text-dark"></i>
+                        <span>Blogs</span>
+                    </span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-secondary small"></i>
+                </a>
+                <a href="#discounts" target="_blank" rel="noopener noreferrer"
+                    class="drawer-item d-flex align-items-center justify-content-between px-3 py-2 text-decoration-none">
+                    <span class="d-flex align-items-center gap-3 fw-semibold">
+                        <i class="fa-regular fa-file-lines fs-5 text-dark"></i>
+                        <span>Bank Discounts</span>
+                    </span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-secondary small"></i>
+                </a>
+            </div>
+        </div>
+        <footer class="drawer-footer py-3 px-4 d-flex align-items-center justify-content-center gap-2">
+            <img src="images/footer-img.webp" alt="footer" style="width: 200px;">
+        </footer>
+    </aside>
+    <!-- animation green stars -->
+    <div class="css-stars-layer position-fixed top-0 start-0 w-100 vh-100 pe-none">
+        <span class="css-star s1"></span>
+        <span class="css-star s2"></span>
+        <span class="css-star s3"></span>
+        <span class="css-star s4"></span>
+        <span class="css-star s5"></span>
+        <span class="css-star s6"></span>
+        <span class="css-star s7"></span>
+        <span class="css-star s8"></span>
+    </div>
+    <main>
+        <!-- section 1 -->
+        <section class=" d-flex row-gap-3 flex-column">
+            <div class="fried-chicken position-relative overflow-hidden mx-auto my-3 rounded-5 border-bottom borde
+            r-2 border-secondary-subtle"
+                style="width: 1050px; max-width: 100%; height: 430px;">
+                <img src="images/first-banner.webp" alt="kababjees fried chicken"
+                    class="d-block w-100 h-100 rounded-5" style="object-fit: cover;">
+
+                <!-- Bottom-Right Secure Payments (2 Images + Top Text) -->
+                <div class="secure-payment-box position-absolute bottom-0 end-0 px-3 py-2">
+                    <div class="text-white fw-bold text-uppercase mb-1" style="font-size: 14px; letter-spacing: 1px;">
+                        Secure Payments
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <div class="bg-white rounded-2 px-2 py-1 d-flex align-items-center justify-content-center"
+                            style="width: 68px; height: 42px;">
+                            <img src="images/visa-card.webp" alt="Visacard" class="img-fluid"
+                                style="max-height: 28px; object-fit: contain;">
+                        </div>
+                        <div class="bg-white rounded-2 px-2 py-1 d-flex align-items-center justify-content-center"
+                            style="width: 68px; height: 42px;">
+                            <img src="images/mastercard.webp" alt="Mastercard" class="img-fluid"
+                                style="max-height: 28px; object-fit: contain;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container d-flex flex-column gap-5">
+                <div class="position-relative ">
+                    <div class="container-grid-2 text-center">
+                        <a href="#green-range"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4">
+                                <img src="images/green-range.webp" alt="The Green Range">
+                            </div>
+                            <span class="category-label text-danger fw-semibold">THE Green Range</span>
+                        </a>
+                        <a href="#arabic-delicacies"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4">
+                                <img src="images/arabic-delicacies.webp" alt="Arabic Delicacies">
+                            </div>
+                            <span class="category-label text-danger fw-semibold">Arabic Delicacies</span>
+                        </a>
+
+                        <a href="#sando"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4 sando-pulse">
+                                <img src="images/sando.webp" alt="Sando">
+                            </div>
+                            <span class="category-label text-danger fw-semibold sando-pulse">Sando</span>
+                        </a>
+
+                        <a href="#exclusive-deals"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4">
+                                <img src="images/exclusive-deals.webp" alt="Exclusive Deals">
+                            </div>
+                            <span class="category-label text-danger fw-semibold">Exclusive Deals</span>
+                        </a>
+
+                        <a href="#summer-deals"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4">
+                                <img src="images/summer-deals.webp" alt="Summer Deals">
+                            </div>
+                            <span class="category-label text-danger fw-semibold">Summer Deals</span>
+                        </a>
+
+                        <a href="#new-arrival"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4">
+                                <img src="images/new-arrival.webp" alt="New Arrival">
+                            </div>
+                            <span class="category-label text-danger fw-semibold">New Arrival</span>
+                        </a>
+
+                        <a href="#meal-deals"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4">
+                                <img src="images/meal-deal.webp" alt="Meal Deals">
+                            </div>
+                            <span class="category-label text-danger fw-semibold">Meal Deals</span>
+                        </a>
+
+                        <a href="#premium-burgers"
+                            class="category-item text-decoration-none d-flex flex-column align-items-center">
+                            <div class="category-img-box rounded-4">
+                                <img src="images/premium.webp" alt="Premium Burgers">
+                            </div>
+                            <span class="category-label text-danger fw-semibold">Premium Burgers</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Search Bar Wrapper -->
+                <div class="container my-4" id="search-bar">
+                    <form class="kababjees-search mx-auto d-flex align-items-center bg-white rounded-pill px-2 py-1">
+                        <label for="kababjeesSearchInput"
+                            class="search-circle-btn bg-danger text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 mb-0">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </label>
+                        <div class="position-relative flex-grow-1 h-100 d-flex align-items-center px-3">
+                            <input type="text" id="kababjeesSearchInput"
+                                class="form-control border-0 shadow-none bg-transparent p-0 w-100" placeholder=" "
+                                autocomplete="off">
+                            <div class="search-anim-placeholder d-flex align-items-center">
+                                <span>Search for&nbsp;</span>
+                                <span class="word-stack">
+                                    <span class="w-item w-1">Family Combo 3...</span>
+                                    <span class="w-item w-2">Crunch Burger...</span>
+                                    <span class="w-item w-3">Arabic Delicacies...</span>
+                                    <span class="w-item w-4">Sando...</span>
+                                </span>
+                            </div>
+                        </div>
+                        <button type="submit"
+                            class="search-circle-btn search-right-btn bg-danger text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 border-0"
+                            aria-label="Search">
+                            <i class="fa-solid fa-arrow-right icon-arrow"></i>
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+
+        </section>
+        <!-- section 2 -->
+        <section class="popular-items-section py-4">
+            <div class="container-fluid popular-container px-3 px-md-4 px-lg-4">
+                <!-- Section Heading -->
+                <div class="mb-3">
+                    <div class="d-inline-flex align-items-start gap-2">
+                        <i class="fa-solid fa-fire text-warning fs-4 mt-1"></i>
+                        <div class="head-text d-inline-flex flex-column align-items-start">
+                            <h2 class="popular-heading mb-0 lh-1">
+                                <strong>POPULAR</strong>
+                                <span class="text-danger">ITEMS</span>
+                            </h2>
+                            <p class="popular-subtext text-dark mb-0 mt-1">Most Ordered Right Now</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 Cards Row -->
+                <div class="row row-cols-2 row-cols-sm-2 row-cols-lg-4 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="popular-card h-100 d-flex flex-column">
+                            <div class="popular-img-box rounded-4 overflow-hidden mb-2">
+                                <img src="images/ultimate.webp" alt="Ultimate Crunch Feast"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-end gap-2 mt-auto">
+                                <div>
+                                    <h3 class="popular-title text-uppercase fw-bold mb-1">ULTIMATE CRUNCH FEAST</h3>
+                                    <p class="popular-price text-secondary fw-semibold mb-0">RS. 1560</p>
+                                </div>
+                                <button type="button"
+                                    class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                    aria-label="Add Ultimate Crunch Feast">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="popular-card h-100 d-flex flex-column">
+                            <div class="popular-img-box rounded-4 overflow-hidden mb-2">
+                                <img src="images/family-combo.webp" alt="Family Combo 3"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-end gap-2 mt-auto">
+                                <div>
+                                    <h3 class="popular-title text-uppercase fw-bold mb-1">FAMILY COMBO 3</h3>
+                                    <p class="popular-price text-secondary fw-semibold mb-0">RS. 2650</p>
+                                </div>
+                                <button type="button"
+                                    class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                    aria-label="Add Family Combo 3">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="popular-card h-100 d-flex flex-column">
+                            <div class="popular-img-box rounded-4 overflow-hidden mb-2">
+                                <img src="images/chick-n-crunch.webp" alt="Chick N' Crunch Burger"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-end gap-2 mt-auto">
+                                <div>
+                                    <h3 class="popular-title text-uppercase fw-bold mb-1">CHICK N' CRUNCH BURGER</h3>
+                                    <p class="popular-price text-secondary fw-semibold mb-0">RS. 310</p>
+                                </div>
+                                <button type="button"
+                                    class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                    aria-label="Add Chick N' Crunch Burger">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="popular-card h-100 d-flex flex-column">
+                            <div class="popular-img-box rounded-4 overflow-hidden mb-2">
+                                <img src="images/majesty.webp" alt="The Majesty" class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-end gap-2 mt-auto">
+                                <div>
+                                    <h3 class="popular-title text-uppercase fw-bold mb-1">THE MAJESTY</h3>
+                                    <p class="popular-price text-secondary fw-semibold mb-0">RS. 770</p>
+                                </div>
+                                <button type="button"
+                                    class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                    aria-label="Add The Majesty">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- section 3 -->
+        <!-- Green Range Cards Section (Bootstrap Grid) -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <!-- Green Range Banner -->
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/green-ranges.webp" alt="Green Range" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div
+                                class="menu-img-box d-flex align-items-center justify-content-center mb-2 w-100 rounded-4">
+                                <img src="images/black-g-burger.webp" alt="Black G Burger"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class=" ps-1 ps-md-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold ">BLACK G BURGER</h3>
+                                <p class="menu-card-desc">
+                                    A crispy chicken fillet loaded with bold, fiery flavours and signature G sauce,
+                                    packed int...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 650</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/g-double-down.webp" alt="G Double Down"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class=" ps-1 ps-md-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">G DOUBLE DOWN</h3>
+                                <p class="menu-card-desc">
+                                    Double the crispy chicken, double the flavour and double the chaos. An ultimate...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 900</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/green-blaze-fries.webp" alt="Green Blaze Fries"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class=" ps-1 ps-md-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">GREEN BLAZE FRIES</h3>
+                                <p class="menu-card-desc">
+                                    Golden crispy fries loaded with crunchy chicken, jalapeños and a generous drizzle...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 720</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/green-blaze-wings.webp" alt="Green Blaze Fries"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class=" ps-1 ps-md-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Green blaze wings</h3>
+                                <p class="menu-card-desc">
+                                    Six crispy chicken wings drizzled with bold BBQ and signature G sauce for an...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/green-zing-strips.webp" alt="Green Blaze Fries"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Green zing strips combo</h3>
+                                <p class="menu-card-desc">
+                                    Crispy chicken strips topped with salsa seasoning and jalapenos, served with...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 1090</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 mb-2 me-2 rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/g-tonic.webp" alt="Green Blaze Fries"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">G Tonic</h3>
+                                <p class="menu-card-desc">
+                                    A refreshingly bold beverage crafted to cool down the chaos and complement the...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 350</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- section 4 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <!-- Green Range Banner -->
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/arabic-del.webp" alt="arabic banner" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box-2 d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/fish-mandi-madabee.webp" alt="Black G Burger"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="p-0 ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">FRIED FISH MANDI</h3>
+                                <p class="menu-card-desc">
+                                    Golden, crispy fried fish served over a bed of aromatic Arabic-style Mandi rice,
+                                    infused...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-end mt-auto">
+                                    <div
+                                        class="menu-card-price fw-bold text-dark d-inline-flex align-items-baseline gap-1">
+                                        <span class="price-amount">RS. 1500</span>
+                                    </div>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box-2 d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/fish-mandi-madabee.webp" alt="G Double Down"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="p-0 ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">FRIED Fish MADABEE</h3>
+                                <p class="menu-card-desc">
+                                    Crispy, golden-fried fish paired with flavorful Arabic-style Madabee rice...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-end mt-auto">
+                                    <div
+                                        class="menu-card-price fw-bold text-dark d-inline-flex align-items-baseline gap-1">
+                                        <span class="price-amount">RS. 1550</span>
+                                    </div>
+                                    <button type="button"
+                                    class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                    aria-label="Add Green Blaze Fries">
+                                    <i class="fa-solid fa-plus"></i>
+                                </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box-2 d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/clsic-fried-chick.webp" alt="Green Blaze Fries"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="p-0 ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">CLASSIC FRIED PLAIN CHICKEN...
+                                </h3>
+                                <p class="menu-card-desc invisible ">
+                                    Crispy, golden-fried fish paired with flavorful Arabic-style Madabee rice...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-end mt-auto">
+                                    <div
+                                        class="menu-card-price fw-bold text-dark d-inline-flex align-items-baseline gap-1">
+                                        <span class="price-from text-uppercase">FROM</span>
+                                        <span class="price-amount">RS. 1150</span>
+                                    </div>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box-2 d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/spicy-fried--madabee.webp" alt="Green Blaze Fries"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="p-0 ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">SPICY FRIED CHICKEN MADABEE</h3>
+                                <p class="menu-card-desc invisible">
+                                    Six crispy chicken wings drizzled with bold BBQ and signature G sauce for an...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-end mt-auto">
+                                    <div
+                                        class="menu-card-price fw-bold text-dark d-inline-flex align-items-baseline gap-1">
+                                        <span class="price-from text-uppercase">FROM</span>
+                                        <span class="price-amount">RS. 1150</span>
+                                    </div>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box-2 d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/smoky-fried-mandi.webp" alt="Green Blaze Fries"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="p-0 ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">SMOKY FRIED CHICKEN MANDI</h3>
+                                <p class="menu-card-desc invisible">
+                                    Crispy chicken strips topped with salsa seasoning and jalapenos, served with...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-end mt-auto">
+                                    <div
+                                        class="menu-card-price fw-bold text-dark d-inline-flex align-items-baseline gap-1">
+                                        <span class="price-from text-uppercase">FROM</span>
+                                        <span class="price-amount">RS. 1250</span>
+                                    </div>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- section 5 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/sando-banner.webp" alt="Green Range" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box- d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/nashville.webp" alt="herb and mint"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Herb & Mint Chicken Sando</h3>
+                                <p class="menu-card-desc">
+                                    A crispy chicken fillet infused with refreshing herbs and mint, layered with creamy
+                                    sauce...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 690</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-3 rounded-4">
+                                <img src="images/nashville.webp" alt="nashville sando"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Nashville Sando</h3>
+                                <p class="menu-card-desc">
+                                    Crispy, juicy chicken fillet coated in bold Nashville-style spices, tucked into a
+                                    soft...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 690</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/nashville-2.webp" alt="nashville 2"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">2 Nashville Sando</h3>
+                                <p class="menu-card-desc">
+                                    Get 2 Nashville Sando in Just 1200pkr
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 1200</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/herb-2.webp" alt="herb and mint 2 sando"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">2 Herb & Mint Sando</h3>
+                                <p class="menu-card-desc">
+                                    Get 2 Herb & Mint Sando in just 1200pkr
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 1200</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- section 6 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/exclusive-banner.webp" alt="exclusive deals"
+                            class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/crunch-munch.webp" alt="crunch and munch"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Crunch & Munch</h3>
+                                <p class="menu-card-desc">
+                                    6 Chicken Strips,, fries, 2 dips, and 2 330ml drink
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 1040</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/stripzilla-3.webp" alt="stripzilla"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">3 STRIPZILLA +3 DRINKS DEAL.
+                                </h3>
+                                <p class="menu-card-desc">
+                                    GET 3 STRIPZILLA + 3 Drinks IN JUST 1190PKR
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 1190</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- section 7 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/midnight-deal.webp" alt="midnight deals"
+                            class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/m-deal-1.webp" alt="Midnight Deal 1"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Midnight Deal 1</h3>
+                                <p class="menu-card-desc">
+                                    2 Chick N Crunch Burger & 2 Drinks
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 610</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/m-deal-2.webp" alt="Midnight Deal 2"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Midnight Deal 2</h3>
+                                <p class="menu-card-desc">
+                                    Zienga Burger & 1 Drink
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 520</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/m-deal-2.webp" alt="Midnight Deal 2"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Midnight Deal 3</h3>
+                                <p class="menu-card-desc">
+                                    Majesty Burger & 1 DRINK
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 710</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- section 8 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/summer-banner.webp" alt="summer deals"
+                            class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/summer-deal-1.webp" alt="Summer Deal 1"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Summer Deal 1</h3>
+                                <p class="menu-card-desc">
+                                    Chick N Crunch, Crispy Chicken Pc & Regular Drink [Can/345ml Drink] (Selecting...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 620</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+        <!-- section 9 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/new-arrival-banner.webp" alt="new arrival"
+                            class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/chicken-crispy-roll.webp" alt="chicken crispy roll"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Chicken Crispy Roll</h3>
+                                <p class="menu-card-desc">
+                                    Golden crispy paratha paired with crispy chicken strips, smooth mayo, and a spicy...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 450</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/crunchy-chesse.webp" alt="crunchy cheesey"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Crunchy Cheesey Overloaded...
+                                </h3>
+                                <p class="menu-card-desc">
+                                    A hearty bed of rice topped with crispy, golden chicken bites, drizzled with
+                                    rich,...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 450</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/crunchy-cheese-2.webp" alt="crunch cheesey"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Crunchy Cheesey Overloaded...
+                                </h3>
+                                <p class="menu-card-desc">
+                                    A mountain of crispy fries loaded with crunchy chicken bites, smothered in...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 720</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/spicy-gigantic.webp" alt="Spicy Gigantic Burrito"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Spicy Gigantic Burrito</h3>
+                                <p class="menu-card-desc">
+                                    A warm tortilla wrapped around a mouthwatering medley of crispy chicken,...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 690</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/rice-n-spice.webp" alt="Rice N Spice"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Rice N Spice</h3>
+                                <p class="menu-card-desc">
+                                    Savory spiced rice infused with buttery richness, perfectly paired with crispy
+                                    Hot...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 420</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/classic-mayo.webp" alt="Classic Mayo Loaded Fries"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Classic Mayo Loaded Fries</h3>
+                                <p class="menu-card-desc">
+                                    Golden, crispy fries topped with tender, crunchy chicken chunks, drizzled with a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 690</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/spicy-salsa-cheese.webp" alt="Spicy Salsa Cheesy Loaded"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Spicy Salsa Cheesy Loaded</h3>
+                                <p class="menu-card-desc">
+                                    Crispy chips coated in flavorful salsa powder, generously topped with a rich,
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 720</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 8 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/stripzilla.webp" alt="StripZilla"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">StripZilla</h3>
+                                <p class="menu-card-desc">
+                                    A soft, cornmeal-dusted bun stuffed with two crispy, crunchy chicken strips and a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 390</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 9 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/siracha-wrap.webp" alt="Siracha Wrap"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Siracha Wrap</h3>
+                                <p class="menu-card-desc invisible">
+                                    Golden, crispy fries topped with tender, crunchy chicken chunks, drizzled with a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 450</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section 10 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/korean-range.webp" alt="korean range" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/korean-loaded-fries.webp" alt="Korean Loaded Friesl"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Original Korean Loaded Fries
+                                </h3>
+                                <p class="menu-card-desc">
+                                    Crispy fries tossed in a tantalizing salsa powder, topped with our irresistible
+                                    Origina...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 790</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/korean-rice.webp" alt="Korean Rice"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Original Korean Rice</h3>
+                                <p class="menu-card-desc">
+                                    Fragrant rice, infused with a buttery richness, served with crispy Hot Shots...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 590</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/korean-spicy-ramen.webp" alt="Korean Spicy Ramen"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Original Korean Spicy Ramen...
+                                </h3>
+                                <p class="menu-card-desc">
+                                    Known for their bold flavors and intense heat, Korean spicy ramen is the ultimate...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 1020</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/korean-extreme.webp" alt="Korean Extreme"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Original Korean Extreme</h3>
+                                <p class="menu-card-desc">
+                                    Known for their bold flavors and intense heat, Korean Extreme spicy ramen is the...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 1020</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/korean-burger.webp" alt="Original Korean Burger"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Original Korean Burger</h3>
+                                <p class="menu-card-desc">
+                                    Indulge in our one of a kind burger featuring soft, handcrafted buns that embrace
+                                    a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 720</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/korean-hot-wings.webp" alt="Korean Hot Wings 8"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Original Korean Hot Wings 8</h3>
+                                <p class="menu-card-desc">
+                                    Savor the perfect blend of heat and flavor with our crispy, golden wings, tossed in
+                                    a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 750</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/korean-chicky-bites.webp" alt="Korean Chicky Bites"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Original Korean Chicky Bites
+                                </h3>
+                                <p class="menu-card-desc">
+                                    Bite-sized crispy chicken, coated in our mouthwatering Korean sauce, offering a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 600</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section 11 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/wing-it-banner.webp" alt="wing it" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/plain-crispy-wings.webp" alt="plain crispy wings"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">PLAIN CRISPY WINGS 8 pcs</h3>
+                                <p class="menu-card-desc">
+                                    8 Pcs. Crisp to perfection, our crispy yet juicy bucket of wings.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/sizzling-salsa-wings.webp" alt="sizzling salsa wings"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">SIZZLING SALSA WINGS 8 pcs</h3>
+                                <p class="menu-card-desc">
+                                    8 Pcs. Spices to perfection, dusted with our special sizzling salsa seasoning.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/buffalo-spicy-wings.webp" alt="buffalo spicy wings"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">BUFFALO SPICY WINGS 8 pcs</h3>
+                                <p class="menu-card-desc">
+                                    8 pcs. Our crispy take on wings topped with tangy spicy buffalo sauce.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/thai-sweet-chilli.webp" alt="thai sweet chilli"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">THAI SWEET CHILLI WINGSS 8 pcs
+                                </h3>
+                                <p class="menu-card-desc">
+                                    8 pcs. Crispy Fried wings, tossed in sweet yet spicy chili sauce for a succlent...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/honey-mustard-wings.webp" alt="honey mustard wings"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">HONEY MUSTARD WINGS 8 pcs</h3>
+                                <p class="menu-card-desc">
+                                    8 Pcs. Crispy fried wings, tossed in sweet yet delcious honey mustard sauce.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section 12 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/sweet-banner.webp" alt="sweet" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/chocolate-vanilla-bar.webp" alt="chocolate vanilla bar"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Classic Chocolate Vanilla Bar
+                                </h3>
+                                <p class="menu-card-desc">
+                                    A rich, creamy vanilla ice cream wrapped in a smooth, indulgent milk chocolate
+                                    coating...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 190</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/red-velvet-cake.webp" alt="red velvet can cake"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">RED VELVET CAKE IN A CAN PER...
+                                </h3>
+                                <p class="menu-card-desc">
+                                    Layers of classic red velvet sponge cake paired with smooth, cream cheese
+                                    frosting...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 420</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/choco-heaven-cake.webp" alt="choco heaven cake"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">CHOCO-HEAVEN CAKE IN A CAN...
+                                </h3>
+                                <p class="menu-card-desc">
+                                    layers of moist chocolate sponge, rich chocolate ganache, and decadent fudge,...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 420</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section 13 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/fish-banner.webp" alt="fish" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/fish-chips.webp" alt="fish & chips"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Fish & Chips With Tarter Sauc...
+                                </h3>
+                                <p class="menu-card-desc">
+                                    A delectable duo of crispy, golden-fried fish served alongside a generous portion
+                                    of...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 890</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/fish-albaik.webp" alt="fish with albaik sauce"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Fish & Chips With Al Baik Sauc...</h3>
+                                <p class="menu-card-desc">
+                                    A delectable duo of crispy, golden-fried fish, perfectly paired with a generous
+                                    portion of...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 890</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/fish-burger.webp" alt="fish burger"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Fish Burger With Tarter Sauce </h3>
+                                <p class="menu-card-desc">
+                                    Perfectly crispy fried fish nestled in soft, pillowy buns, paired with a rich and
+                                    flavorful...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 690</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 mb-2 me-2 d-flex align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/fish-burger.webp" alt="fish burger with albaik sauce"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Fish Burger With Al Baik Sauce
+                                </h3>
+                                <p class="menu-card-desc">
+                                    Perfectly crispy fried fish nestled in soft, fluffy buns, enhanced with Kababjees...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 690</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section 14 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/chicky-bites-banner.webp" alt="chicky bites"
+                            class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/sizzling-salsa-chicken.webp" alt="sizzling salsa bites"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">SIZZLING SALSA CHICKEN BITES </h3>
+                                <p class="menu-card-desc">
+                                    9 Pcs. Crisp to perfection chicken bites, dusted with our special sizzling salsa...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 490</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/plain-bites.webp" alt="plain chicken bites"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">PLAIN CHICKEN BITES 9 pcs</h3>
+                                <p class="menu-card-desc">
+                                    9 Pcs. Crisp to perfection, our crispy yet juicy bucket of chicken bites. Perfect
+                                    choice...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 490</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/buffalo-bites.webp" alt="buffalo chicken bites"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">BUFFALO CHICKEN BITES 9 PCS</h3>
+                                <p class="menu-card-desc">
+                                    9 Pcs. Crisp to perfection chicken bites, topped with tangy spicy buffalo sauce.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 490</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/thai-sweet-bites.webp" alt="thai sweet chilli bites"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">THAI SWEET CHILLI CHICKEN BIT... </h3>
+                                <p class="menu-card-desc">
+                                    9 Pcs. Crisp to perfection chicken bites, tossed in sweet yet spicy chilli sauce for
+                                    a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/honey-bites.webp" alt="honey mustard bites"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">HONEY MUSTARD CHICKEN BITES...
+                                </h3>
+                                <p class="menu-card-desc">
+                                    9 Pcs. Crisp to perfection chicken bites, tossed in sweet yet delicious honey...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section 15 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/snacks-banner.webp" alt="snacks" class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box h-100 d-flex align-items-center justify-content-center mb-3 rounded-4">
+                                <img src="images/raita.webp" alt="raita" class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Raita</h3>
+                                <p class="menu-card-desc">
+                                    Creamy and refreshing yogurt blended with aromatic herbs and mild spices, offering
+                                    a...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 50</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box  h-100 d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/salsa-masala.webp" alt="salsa masala"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">SIZZLING SALSA WINGS 8 pcs</h3>
+                                <p class="menu-card-desc">
+                                    A flavorful blend of aromatic spices, herbs, and zesty seasonings, delivering a
+                                    rich,...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 50</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/honey-sauce.webp" alt="honey mustard sauce"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Honey Mustard Sauce</h3>
+                                <p class="menu-card-desc invisible">
+                                    8 pcs. Our crispy take on wings topped with tangy spicy buffalo sauce.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 80</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/siracha-sauce.webp" alt="siracha sauce"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Siracha Sauce</h3>
+                                <p class="menu-card-desc invisible">
+                                    8 pcs. Crispy Fried wings, tossed in sweet yet spicy chili sauce for a succlent...
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 80</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center rounded-4 justify-content-center mb-2">
+                                <img src="images/zing-chicken-strips.webp" alt="zing chicken strips"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">ZING CHICKEN STRIPS 4pcs</h3>
+                                <p class="menu-card-desc">
+                                    Crunchy chicken strips, a must for kids.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 500</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/chicken-piece.webp" alt="chicken piece"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Chicken Piece ( Single )</h3>
+                                <p class="menu-card-desc invisible">
+                                    8 Pcs. Crisp to perfection, our crispy yet juicy bucket of wings.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 320</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/french-fries.webp" alt="french fries"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">French Fries</h3>
+                                <p class="menu-card-desc">
+                                    Soft Potato Wedges With A Crispy Exterior That Will Make Your Day!
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 340</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/masala-fries.webp" alt="masala fries"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Masala Fries</h3>
+                                <p class="menu-card-desc">
+                                    Soft Potato Wedges With A Crispy Exterior tossed in chatpata seasoning.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 360</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 9 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/albaik-fries-bucket.webp" alt="fries bucket"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">FRIES BUCKET WITH AL-BAIK DIP
+                                </h3>
+                                <p class="menu-card-desc">
+                                    Crisp to tooth french fries along with our delicious garlic sauce.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 490</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 10 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/dinner-roll.webp" alt="dinner roll"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Dinner Roll</h3>
+                                <p class="menu-card-desc invisible">
+                                    8 Pcs. Spices to perfection, dusted with our special sizzling salsa seasoning.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 640</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 11 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/coleslaw.webp" alt="colslaw"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Coleslaw</h3>
+                                <p class="menu-card-desc invisible">
+                                    Soft Potato Wedges With A Crispy Exterior tossed in chatpata seasoning.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 150</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Green Blaze Fries">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 12 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/albaik-sauce.webp" alt="albaik sauce"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Al-Baik Sauce</h3>
+                                <p class="menu-card-desc">
+                                    Blended with mayonnaise and mustard, seasoned with salt, sugar and vinegar oil.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 80</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 13 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/cheese-slice.webp" alt="cheese slice"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Cheese Slice</h3>
+                                <p class="menu-card-desc invisible">
+                                    8 Pcs. Spices to perfection, dusted with our special sizzling salsa seasoning.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 80</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- section 16 -->
+        <section class="green-range-cards-section py-4">
+            <div class="container-fluid popular-container px-2 px-md-3 px-lg-4">
+                <div class="mt-3 mb-5 px-2 px-md-3 px-lg-4">
+                    <div class="rounded-5 overflow-hidden">
+                        <img src="images/beverages-banner.webp" alt="beverages"
+                            class="w-100 d-block green-range-banner">
+                    </div>
+                </div>
+                <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/water.webp" alt="water" class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Premium Drinking Water 500...
+                                </h3>
+                                <p class="menu-card-desc invisible">
+                                    8 Pcs. Crisp to perfection, our crispy yet juicy bucket of wings.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 120</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add Black G Burger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card h-100 rounded-4 p-1 menu-item-card border-danger d-flex flex-column">
+                            <div class="menu-img-box h-100 d-flex align-items-center justify-content-center mb-2 rounded-4">
+                                <img src="images/cold-drink.webp" alt="cold drinks"
+                                    class="w-100 h-100 object-fit-cover rounded-4">
+                            </div>
+                            <div class="ps-3 d-flex flex-column flex-grow-1">
+                                <h3 class="menu-card-title text-uppercase fw-bold">Regular Drink</h3>
+                                <p class="menu-card-desc invisible">
+                                    8 Pcs. Spices to perfection, dusted with our special sizzling salsa seasoning.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="menu-card-price fw-bold text-black">Rs. 150</span>
+                                    <button type="button"
+                                        class="add-item-btn bg-danger text-white border-0 rounded-3 d-flex mb-2 me-2 align-items-center justify-content-center flex-shrink-0"
+                                        aria-label="Add G Double Down">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- App Download Banner Section -->
+         <!-- section 17 -->
+        <section class="app-promo-section overflow-x-clip">
+            <div
+                class="px-3 app-promo-box position-relative text-white mx-auto d-flex justify-content-center align-items-center">
+                <div
+                    class="app-promo-main position-relative text-white my-3 mx-auto d-flex justify-content-center align-items-center">
+
+                    <!-- Left Content -->
+                    <div
+                        class="col-12 col-lg-6 text-center d-flex flex-column text-lg-start position-relative z-2 pt-0 pb-2">
+                        <div>
+                            <h2 class="app-promo-title text-uppercase mt-0 mb-2">
+                                ORDER FASTER.<br>
+                                EAT SOONER.
+                            </h2>
+                            <p class="app-promo-desc mx-auto mx-lg-0 mb-1">
+                                Download the Kababjees Fried Chicken App for exclusive deals, real-time order
+                                tracking, and seamless reordering.
+                            </p>
+                        </div>
+
+                        <div
+                            class="d-flex flex-wrap justify-content-center justify-content-lg-start align-items-center gap-3 pb-1">
+                            <a href="#" class="store-badge-link" aria-label="Download on the App Store">
+                                <img src="images/ios.webp" alt="Download on the App Store" class="store-badge-img">
+                            </a>
+                            <a href="#" class="store-badge-link" aria-label="Get it on Google Play">
+                                <img src="images/googleplay.webp" alt="Get it on Google Play" class="store-badge-img">
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Right Visuals: Mobile + Mascot -->
+                    <div
+                        class="col-12 col-lg-6 d-flex flex-column flex-sm-row align-items-center justify-content-center mt-5 mt-lg-0 position-lg-static">
+                        <img src="images/footer-banner.webp" alt="Kababjees Mobile App"
+                            class="app-phone-img position-lg-absolute">
+                        <img src="images/kababjeeslogo.webp" alt="Kababjees Mascot"
+                            class="app-mascot-img position-lg-absolute">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-white border-top pt-5 position-relative">
+        <div class="container">
+            <div class="row g-4 pb-4">
+
+                <!-- Logo -->
+                <div class="col-12 col-sm-6 col-lg-3 d-none d-lg-block">
+                    <img src="images/kababjee-logo.webp" alt="Kababjees Fried Chicken" class="footer-logo">
+                </div>
+
+                <!-- Contact us -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h5 class="fw-bold mb-3">Contact us</h5>
+                    <p class="mb-2"><i class="fa-solid fa-phone text-danger me-2"></i>021-111-666-111</p>
+                    <p class="mb-0 d-flex">
+                        <i class="fa-solid fa-location-dot text-danger me-2 mt-1"></i>
+                        <span>Khaliq-uz-Zaman Rd, Block 8 Clifton, Karachi, Karachi City, Sindh 75600</span>
+                    </p>
+                </div>
+
+                <!-- Follow us -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h5 class="fw-bold mb-3">Follow us</h5>
+                    <div class="d-flex align-items-center gap-3 fs-4">
+                        <a href="#" class="text-danger" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <span class="text-muted">|</span>
+                        <a href="#" class="text-danger" aria-label="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Help -->
+                <div class="col-12 col-sm-6 col-lg-3 d-none d-lg-block">
+                    <h5 class="fw-bold mb-3">Help</h5>
+                    <ul class="list-unstyled d-grid gap-2 mb-0">
+                        <li><a href="#" class="text-dark text-decoration-none">Submit Your Complaint</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Our Locations</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Blogs</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Bank Discounts</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Food Strip -->
+        <img src="images/footerbg.webp" alt="Kababjees Menu" class="w-100 d-block footer-food-strip">
+
+        <!-- Bottom Red Bar -->
+        <div class="red-bar text-white text-center py-3 small" style="background-color: #dc1414;">
+            <img src="images/footer-img.webp" alt="" style="width: 200px; filter: brightness(0) invert(1);"
+                class="footer-img"> |
+            <a href="#" class=" footer-text text-white text-decoration-underline" style="width: 200px;">PRIVACY
+                POLICY</a> |
+            <a href="#" class=" footer-text text-white text-decoration-underline" style="width: 200px;">FAQS</a>
+        </div>
+
+        <!-- Fixed Left & Right Buttons -->
+        <button type="button" class="btn btn-danger position-fixed bottom-0 start-0 m-3 rounded-4 shadow z-3"
+            aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="#search-bar" class="btn btn-danger position-fixed bottom-0 start-0 m-3 rounded-4 shadow z-3"
+                aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i></a>
+        </button>
+        <a href="#" class="btn btn-danger position-fixed bottom-0 end-0 m-3 rounded-4 shadow z-3"
+            aria-label="Scroll to top">
+            <i class="fa-solid fa-chevron-up"></i>
+        </a>
+    </footer>
+</body>
+
+</html>
